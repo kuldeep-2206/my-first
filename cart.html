@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<style>
+    body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+}
+
+.cart-container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.cart-item img {
+    width: 100px;
+    border-radius: 8px;
+}
+
+.item-details {
+    flex: 1;
+    margin-left: 20px;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.quantity button {
+    padding: 5px 12px;
+    border: none;
+    background-color: #3498db;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.quantity input {
+    width: 40px;
+    text-align: center;
+    padding: 5px;
+}
+
+.remove-btn {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.remove-btn:hover {
+    background-color: darkred;
+}
+
+.cart-summary {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.checkout-btn {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.checkout-btn:hover {
+    background-color: darkgreen;
+}
+header{
+    background:#3a2b2b;
+    color:#fff;
+    padding:15px;
+    border-radius: 20px;
+}
+
+nav a{
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+    width: 80%;
+}
+</style>
+<body>
+    <header>
+<h1>ShopEasy</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="cart.html">Cart</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<div class="cart-container">
+    <h1>Your Cart 🛒</h1>
+
+    <div class="cart-item">
+        <img src="https://via.placeholder.com/100" alt="Product">
+
+        <div class="item-details">
+            <h2>Product Name</h2>
+            <p class="price">₹999</p>
+        </div>
+
+        <div class="quantity">
+            <button>-</button>
+            <input type="text" value="1">
+            <button>+</button>
+        </div>
+
+        <button class="remove-btn">Remove</button>
+    </div>
+
+    <div class="cart-item">
+        <img src="https://via.placeholder.com/100" alt="Product">
+
+        <div class="item-details">
+            <h2>Another Product</h2>
+            <p class="price">₹1499</p>
+        </div>
+
+        <div class="quantity">
+            <button>-</button>
+            <input type="text" value="2">
+            <button>+</button>
+        </div>
+
+        <button class="remove-btn">Remove</button>
+    </div>
+
+    <div class="cart-summary">
+        <h2>Total: ₹3997</h2>
+        <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+
+</div>
+
+</body>
+</html>
